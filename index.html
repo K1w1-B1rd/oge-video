@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Видеоразборы и памятки по номерам ОГЭ по математике.">
+  <meta name="theme-color" content="#f8f6fc">
+  <title>Видеоуроки ОГЭ · Просто математика</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="lessons.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">π</span>
+        Просто математика
+      </a>
+      <nav aria-label="Основное меню">
+        <a href="index.html#numbers">Все номера</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <div id="home">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">ПОДГОТОВКА К ОГЭ ПО МАТЕМАТИКЕ</p>
+          <h1>Видеоуроки ОГЭ</h1>
+          <p class="hero-text">Выбери номер задания, посмотри разбор и скачай памятку для повторения.</p>
+          <a class="button primary" href="#numbers">Выбрать номер</a>
+        </div>
+        <a class="featured" href="?number=6#drobi">
+          <img src="assets/OGE_6_Drobi_Oblozhka.jpg" width="1280" height="720" alt="">
+          <div class="featured-caption">
+            <span class="eyebrow">НОМЕР 6</span>
+            <strong>Дроби. Четыре действия</strong>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div id="number-page" hidden></div>
+
+    <section class="number-section" id="numbers" aria-labelledby="numbers-title">
+      <h2 id="numbers-title">Номера заданий</h2>
+      <nav class="number-grid" aria-label="Номера ОГЭ" id="number-list"></nav>
+    </section>
+    <noscript><p>Для выбора номера включи JavaScript в браузере.</p></noscript>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>Лемнару Виктория · Просто математика</span>
+    <a href="https://t.me/prostomatematikka">Telegram</a>
+  </footer>
+</body>
+</html>
